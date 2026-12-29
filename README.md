@@ -33,3 +33,7 @@ The Fock space is truncated at 20 states, so results are accurate only for low e
 ## Author
 
 Rona Nasr Esfahani, M.Sc. Physics student, University of Cologne
+
+## License
+
+MIT License, see [LICENSE](LICENSE).
